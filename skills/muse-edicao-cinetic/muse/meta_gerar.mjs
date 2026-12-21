@@ -1,6 +1,6 @@
 // Muse (Meta AI, meta.ai): anexa imagem(ns), cola o prompt, envia, espera vídeo/imagens e baixa.
 // uso: node meta_gerar.mjs <pasta_saida> <id> <prompt.txt> [img1,img2]   (MODO=video|imagem, padrão video)
-// Mesma sessão de Chrome do gflow (rodar com cwd D:\Cloude\gflow). Ritmo humano: poucas gerações.
+// Mesma sessão de Chrome do gflow (rodar com cwd na pasta do perfil do gflow). Ritmo humano: poucas gerações.
 import { pathToFileURL } from "node:url";
 import fs from "node:fs";
 const base = process.env.APPDATA + "/npm/node_modules/@lechcher/gflow-cli/dist/src/";

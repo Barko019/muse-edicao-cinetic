@@ -42,7 +42,7 @@ Estudo técnico e visual baseado nos canais de referência **[@MillzaaDailys](ht
 ### Enquadramento e Identidade Visual (Sem Facecam)
 - **Fundo:** gameplay escalada para `1080x1920` com desfoque (`gblur=sigma=28`).
 - **Gameplay principal:** recorte `830x1080` (com **ajuste dinâmico de `x`** para centralizar o foco da ação/mapa/menus) escalado para `1080x1404` em `y = 258`.
-- **Logo no topo:** `D:\Midia\Clips\Base\Barko19_Logo.png`, largura `520px`, centralizada em `y = 185`, opacidade `58%` (mesmo padrão de posição/opacidade da logo `Millzaa TV`).
+- **Logo no topo:** o PNG da sua logo, largura `520px`, centralizada em `y = 185`, opacidade `58%` (mesmo padrão de posição/opacidade da logo `Millzaa TV`).
 - **Marca d'água inferior:** `LIVE TODOS OS DIAS` / `NOITE/MADRUGADA` centralizada em `y = 1695` (`Arial Bold` `56px`, branco semitransparente com sombra sutil).
 
 ### Legendas e Callouts (quando houver narração gravada)
